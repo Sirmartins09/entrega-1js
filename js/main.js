@@ -16,7 +16,7 @@ const listadoDeProductos = [
 
 // Mensaje de bienvenida
 function simuladorDeTienda() {
-  alert("¡Bienvenido a la tienda de ropa Entre Encajes!\nAcá vas a poder elegir productos y armar tu carrito.");
+  alert("¡Bienvenido a la tienda de ropa Martin Dean!\nAcá vas a poder elegir productos y armar tu carrito.");
 }
 simuladorDeTienda();
 
